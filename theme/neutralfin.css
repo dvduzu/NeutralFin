@@ -4089,6 +4089,11 @@ ul.MuiList-root.MuiMenu-list.MuiList-dense > div:first-child {
     background: var(--bottomOSDGradient);
 }
 
+.videoOsdBottom.videoOsdBottom-hidden,
+.skinHeader.osdHeader.osdHeader-hidden {
+    visibility: hidden;
+}
+
 .skinHeader-withBackground.osdHeader {
     background: var(--topOSDGradient);
 }
