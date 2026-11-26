@@ -14,6 +14,12 @@ You can install this theme by pasting the following code into the custom CSS box
 
 ```css
 @import url('https://cdn.jsdelivr.net/gh/KartoffelChipss/NeutralFin@latest/theme/neutralfin-minified.css');
+
+```
+or
+```css
+@import url('https://cdn.jsdelivr.net/gh/dvduzu/NeutralFin@latest/theme/neutralfin-minified.css');
+
 ```
 
 <details>
